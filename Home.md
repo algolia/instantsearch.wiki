@@ -1,3 +1,3 @@
 Welcome to the instantsearch.js wiki!
 
-[Components]
+[Components](components-spec)
